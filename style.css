@@ -1,0 +1,31 @@
+body {
+    background: #aad3e4;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header {
+    background: rgb(27, 117, 140);
+    color: #fff;
+    text-align: center;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+table {
+    border: 2px solid black;
+    border-radius: 5px;
+} 
+
+th, td {
+    border: 2px solid rgb(126, 69, 234);
+    text-align: center;
+    padding: 8px;
+    margin: 0px;
+}
+
+mark {
+    background-color: rgb(180, 193, 120);
+    color: rgb(14, 34, 165);
+    padding: 4px;
+    border-radius: 7px;
+}
